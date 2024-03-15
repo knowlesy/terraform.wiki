@@ -2,7 +2,10 @@ Each resource within TF has a certain set of attributes and will be specific to 
 
 Example of attributes within the documentation see [here](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/virtual_machine#attributes-reference)
 
-You can also review attributes with each resource you have created when you browse the state file.
+You can also review attributes with each resource you have created when you browse the state file. (terraform.tfstate)
+
+<img width="924" alt="image" src="https://github.com/knowlesy/terraform/assets/20459678/39802a88-d0bc-48de-ad77-0f0b2c979946">
+
 
 Attributes can also be cross referenced the documentation can be found [here](https://developer.hashicorp.com/terraform/language/expressions/references#references-to-resource-attributes)
 
@@ -25,3 +28,5 @@ Then referencing that when creating a Virtual Network
       address_space       = ["10.0.0.0/16"]} 
 
 Note the cross referenced attribute `location` and `resource_group_name`
+
+Reminder that when referencing resources that may require to exist prior before another resource [depends_on](https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on) code should be considered.   
