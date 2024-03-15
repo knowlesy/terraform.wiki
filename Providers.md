@@ -18,6 +18,7 @@ To use resources from a given provider, you need to include some information abo
 
 [Dependency Lock File](https://developer.hashicorp.com/terraform/language/files/dependency-lock) documents an additional HCL file that can be included with a configuration, which tells Terraform to always use a specific set of provider versions.
 
+Types of Providers 
 
 
 Tier | Description | Namespace
