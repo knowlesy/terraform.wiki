@@ -2,28 +2,40 @@ List of commands
 
 ### [initialise](https://www.terraform.io/cli/commands/init)
 
+This initializes a working directory containing Terraform configuration files. This is the first command that should be run after writing a new Terraform configuration or cloning an existing one from version control. It is safe to run this command multiple times.
+
     terraform init 
 
 ### [format script](https://www.terraform.io/cli/commands/fmt)
+
+This command is used to rewrite Terraform configuration files to a canonical format and style. Adhering to the TF language style conventions. 
     
     terraform fmt 
 
 ### [Validate](https://www.terraform.io/cli/commands/validate)
+This command validates the configuration files in a directory, referring only to the configuration and not accessing any remote services such as remote state, provider APIs, etc.
 
     terraform validate
 
 ### [plan](https://www.terraform.io/cli/commands/plan)
 
+This command creates an execution plan, which lets you preview the changes that Terraform plans to make to your infrastructure. By default, when Terraform creates a plan it:
+
+* Reads the current state of any already-existing remote objects to make sure that the Terraform state is up-to-date.
+* Compares the current configuration to the prior state and noting any differences.
+* Proposes a set of change actions that should, if applied, make the remote objects match the configuration.
+
     terraform plan
 
 ### [deploy the config](https://www.terraform.io/cli/commands/apply)
+This command executes the actions proposed in a Terraform plan.
 
     terraform apply
     terraform apply -auto-approve
 
 ### [destroy](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/aws-destroy)
 
-commands below can destroy but you can always comment out the code to remove or "destroy" the resource/data from the desired state 
+The commands below can destroy but you can always comment out the code to remove or "destroy" the resource/data from the desired state. 
 
     terraform plan -destroy
     terraform apply -destroy
@@ -31,5 +43,14 @@ commands below can destroy but you can always comment out the code to remove or 
 
 ### [variables](https://developer.hashicorp.com/terraform/language/values/variables)
 
+Input variables let you customize aspects of Terraform modules without altering the module's own source code. This functionality allows you to share modules across different Terraform configurations, making your module composable and reusable.
+
     terraform plan -var-file values.tfvars
     terraform apply -var-file values.tfvars
+
+### [refresh](https://developer.hashicorp.com/terraform/cli/commands/refresh)
+This command reads the current settings from all managed remote objects and updates the Terraform state to match.
+
+This won't modify your real remote objects, but it will modify the TF STATE! 
+
+    terraform apply -refresh-only -auto-approve
