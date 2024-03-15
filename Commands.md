@@ -25,7 +25,9 @@ This command creates an execution plan, which lets you preview the changes that 
 * Compares the current configuration to the prior state and noting any differences.
 * Proposes a set of change actions that should, if applied, make the remote objects match the configuration.
 
-    terraform plan
+
+    `terraform plan`
+
 
 ### [deploy the config](https://www.terraform.io/cli/commands/apply)
 This command executes the actions proposed in a Terraform plan.
