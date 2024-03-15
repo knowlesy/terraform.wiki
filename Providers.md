@@ -37,3 +37,32 @@ Community
 Community providers are published to the Terraform Registry by individual maintainers, groups of maintainers, or other members of the Terraform community.	Maintainer’s individual or organization account, e.g. DeviaVir/gsuite
 Archived
 Archived Providers are Official or Partner Providers that are no longer maintained by HashiCorp or the community. This may occur if an API is deprecated or interest was low.	hashicorp or third-party
+
+### [Configuration](https://developer.hashicorp.com/terraform/language/providers/configuration)
+
+* Provider configurations belong in the root module of a Terraform configuration. 
+* Some providers require you to configure them with endpoint URLs, cloud regions, or other settings before Terraform can use them. 
+
+Example:
+
+` provider "google" { 
+  project = "acme-app"
+  region  = "us-central1"
+}`
+
+### [Versioning ](https://developer.hashicorp.com/terraform/language/expressions/version-constraints)
+
+Within terraform you have the ability to specify specific version of each provider 
+
+The following operators are valid:
+
+[=](https://developer.hashicorp.com/terraform/language/expressions/version-constraints#) (or no operator): Allows only one exact version number. Cannot be combined with other conditions.
+
+[!=](https://developer.hashicorp.com/terraform/language/expressions/version-constraints#-1): Excludes an exact version number.
+
+[>](https://developer.hashicorp.com/terraform/language/expressions/version-constraints#-2), >=, <, <=: Comparisons against a specified version, allowing versions for which the comparison is true. "Greater-than" requests newer versions, and "less-than" requests older versions.
+
+[~>](https://developer.hashicorp.com/terraform/language/expressions/version-constraints#-3): Allows only the rightmost version component to increment. This format is referred to as the pessimistic constraint operator. For example, to allow new patch releases within a specific minor release, use the full version number:
+
+[~> 1.0.4](https://developer.hashicorp.com/terraform/language/expressions/version-constraints#1-0-4): Allows Terraform to install 1.0.5 and 1.0.10 but not 1.1.0.
+[~> 1.1](https://developer.hashicorp.com/terraform/language/expressions/version-constraints#1-1): Allows Terraform to install 1.2 and 1.10 but not 2.0.
