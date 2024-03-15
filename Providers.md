@@ -1,14 +1,14 @@
-### List of providers - https://registry.terraform.io/browse/providers
+### [List of Providers](https://registry.terraform.io/browse/providers)
 
-### Explanation of providers - https://developer.hashicorp.com/terraform/language/providers
+### [Explanation of Providers](https://developer.hashicorp.com/terraform/language/providers)
 
-"Terraform relies on plugins called providers to interact with cloud providers, SaaS providers, and other APIs.
+"_Terraform relies on plugins called providers to interact with cloud providers, SaaS providers, and other APIs._
 
-Terraform configurations must declare which providers they require so that Terraform can install and use them. Additionally, some providers require configuration (like endpoint URLs or cloud regions) before they can be used."
+_Terraform configurations must declare which providers they require so that Terraform can install and use them. Additionally, some providers require configuration (like endpoint URLs or cloud regions) before they can be used._"
 
-"Each provider adds a set of [resource types](https://developer.hashicorp.com/terraform/language/resources) and/or [data sources](https://developer.hashicorp.com/terraform/language/data-sources) that Terraform can manage."
+"_Each provider adds a set of [resource types](https://developer.hashicorp.com/terraform/language/resources) and/or [data sources](https://developer.hashicorp.com/terraform/language/data-sources) that Terraform can manage._"
 
-### Utilising Providers - https://developer.hashicorp.com/terraform/language/providers#how-to-use-providers  
+### [Utilising Providers](https://developer.hashicorp.com/terraform/language/providers#how-to-use-providers  )
 
 To use resources from a given provider, you need to include some information about it in your configuration. See the following pages for details:
 
@@ -18,7 +18,7 @@ To use resources from a given provider, you need to include some information abo
 
 [Dependency Lock File](https://developer.hashicorp.com/terraform/language/files/dependency-lock) documents an additional HCL file that can be included with a configuration, which tells Terraform to always use a specific set of provider versions.
 
-### Types of Providers - https://developer.hashicorp.com/terraform/language/providers#how-to-find-providers
+### [Types of Providers](https://developer.hashicorp.com/terraform/language/providers#how-to-find-providers)
 
 
 Tier | Description | Namespace
