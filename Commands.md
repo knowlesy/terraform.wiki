@@ -12,7 +12,7 @@ This command is used to rewrite Terraform configuration files to a canonical for
     
     terraform fmt 
 
-### [Validate](https://www.terraform.io/cli/commands/validate)
+### [validate](https://www.terraform.io/cli/commands/validate)
 This command validates the configuration files in a directory, referring only to the configuration and not accessing any remote services such as remote state, provider APIs, etc.
 
     terraform validate
