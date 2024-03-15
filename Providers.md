@@ -45,10 +45,10 @@ Archived Providers are Official or Partner Providers that are no longer maintain
 
 Example:
 
-` provider "google" { 
-  project = "acme-app"
-  region  = "us-central1"
-}`
+    provider "google" { 
+    project = "acme-app"
+    region  = "us-central1"
+    }
 
 ### [Versioning ](https://developer.hashicorp.com/terraform/language/expressions/version-constraints)
 
