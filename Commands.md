@@ -23,6 +23,8 @@ List of commands
 
 ### [destroy](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/aws-destroy)
 
+commands below can destroy but you can always comment out the code to remove or "destroy" the resource/data from the desired state 
+
     terraform plan -destroy
     terraform apply -destroy
     terraform apply -destroy -auto-approve
