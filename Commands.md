@@ -43,12 +43,20 @@ The commands below can destroy but you can always comment out the code to remove
     terraform apply -destroy
     terraform apply -destroy -auto-approve
 
-### [variables](https://developer.hashicorp.com/terraform/language/values/variables)
+### [variable files](https://developer.hashicorp.com/terraform/language/values/variables)
 
 Input variables let you customize aspects of Terraform modules without altering the module's own source code. This functionality allows you to share modules across different Terraform configurations, making your module composable and reusable.
 
     terraform plan -var-file values.tfvars
     terraform apply -var-file values.tfvars
+
+### [variables](https://developer.hashicorp.com/terraform/cli/commands/plan#var-name-value)
+
+if you want to pass a variable value into your TF config you can utilise the following commands.... 
+
+    terraform plan -var 'NAME=VALUE'
+    terraform apply -var 'NAME=VALUE'
+
 
 ### [refresh](https://developer.hashicorp.com/terraform/cli/commands/refresh)
 This command reads the current settings from all managed remote objects and updates the Terraform state to match.
