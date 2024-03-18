@@ -42,20 +42,18 @@ Terraform supports both a quoted syntax and a "heredoc" syntax for strings. Both
 **example**
 
 
-resource "aws_eip" "myeip" {
-   vpc      = true
-}
+    resource "aws_eip" "pip" {
+       vpc      = true
+    }
 
-#18.12.30.50
-
-resource "aws_security_group" "allow_all" {
-  name        = "interpolation-demo"
+    resource "aws_security_group" "tcp" {
+      name        = "tcp-443"
 
 
-  ingress {
-    from_port   = 0
-    to_port     = 0
-    protocol    = "-1"
-    cidr_blocks = ["${aws_eip.myeip.public_ip}/32"]
-  }
-}
+      ingress {
+        from_port         = 443
+        ip_protocol       = "tcp"
+        to_port           = 443
+        cidr_blocks = ["${aws_eip.pip.public_ip}/32"]
+      }
+    }
