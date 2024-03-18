@@ -39,3 +39,4 @@ Description
 * Variable definition (string/list variables etc) (variables.tf)
 * Variable values (terraform.tfvars)
 
+your terraform.tfvars can be named different for example if you have a typical DEV/UAT/PROD environment you could have 3 sets of `.tfvars` files dev.tfvars/uat.tfvars etc ..... 
