@@ -30,3 +30,5 @@ Then referencing that when creating a Virtual Network
 Note the cross referenced attribute `location` and `resource_group_name`
 
 Reminder that when referencing resources that may require to exist prior before another resource [depends_on](https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on) code should be considered.   
+
+Formatting for cross referencing `<RESOURCE TYPE>.<NAME>.<ATTRIBUTE>`
