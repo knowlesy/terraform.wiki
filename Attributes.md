@@ -32,3 +32,30 @@ Note the cross referenced attribute `location` and `resource_group_name`
 Reminder that when referencing resources that may require to exist prior before another resource [depends_on](https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on) code should be considered.   
 
 Formatting for cross referencing `<RESOURCE TYPE>.<NAME>.<ATTRIBUTE>`
+
+### String Interpolation 
+
+String literals are the most complex kind of literal expression in Terraform, and also the most commonly used.
+
+Terraform supports both a quoted syntax and a "heredoc" syntax for strings. Both of these syntaxes support template sequences for interpolating values and manipulating text. ([source](https://developer.hashicorp.com/terraform/language/expressions/strings))
+
+**example**
+
+
+resource "aws_eip" "myeip" {
+   vpc      = true
+}
+
+#18.12.30.50
+
+resource "aws_security_group" "allow_all" {
+  name        = "interpolation-demo"
+
+
+  ingress {
+    from_port   = 0
+    to_port     = 0
+    protocol    = "-1"
+    cidr_blocks = ["${aws_eip.myeip.public_ip}/32"]
+  }
+}
