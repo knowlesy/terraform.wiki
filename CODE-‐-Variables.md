@@ -13,3 +13,29 @@ Example
     resource "some_resource" "a" {
       name    = var.user_information.name
     }
+
+
+### TFVARS 
+
+Terraform allows you to define variable files called *.tfvars to create a reusable file for all the variables for a project. 
+
+To set lots of variables, it is more convenient to specify their values in a variable definitions file (with a filename ending in either .tfvars or .tfvars.json) and then specify that file on the command line with `-var-file`
+
+Commandline example
+
+    terraform apply -var-file="testing.tfvars"
+
+ More information from hashicorp [here](https://developer.hashicorp.com/terraform/language/values/variables#variable-definitions-tfvars-files)
+
+File Structure for referencing the tfvars file 
+
+1. main.tf 
+2. variables.tf
+3. terraform.tfvars
+
+Description
+
+* Main Config file (main.tf)
+* Variable definition (string/list variables etc) (variables.tf)
+* Variable values (terraform.tfvars)
+
