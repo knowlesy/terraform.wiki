@@ -40,3 +40,13 @@ Description
 * Variable values (terraform.tfvars)
 
 your terraform.tfvars can be named different for example if you have a typical DEV/UAT/PROD environment you could have 3 sets of `.tfvars` files dev.tfvars/uat.tfvars etc ..... (Note when using a different named file to terraform.tfvars the file needs explicitly referenced as per the command line example above) 
+
+### No Variable defined 
+
+If you specify a variable without a value you will be prompted however if your passing this in as part of the plan via tyhe cli you will ALSO have to do this as part of the apply. 
+
+### Variable locations 
+
+1. variables.tf
+1. terraform.tfvars 
+1. command line 
