@@ -57,3 +57,16 @@ Terraform supports both a quoted syntax and a "heredoc" syntax for strings. Both
         cidr_blocks = ["${aws_eip.pip.public_ip}/32"]
       }
     }
+
+### Outputs
+
+Output values make information about your infrastructure available on the command line, and can expose information for other Terraform configurations to use. Output values are similar to return values in programming languages. more [here](https://developer.hashicorp.com/terraform/language/values/outputs)
+
+Example
+
+    output "api_base_url" {
+      value = "https://${aws_instance.example.private_dns}:8433/"
+    }
+
+Examples of dealing with sensitive outputs [here](https://github.com/knowlesy/terraform/blob/main/Outputs/sensitive_info/main.tf)
+
