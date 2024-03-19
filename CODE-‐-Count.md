@@ -10,3 +10,31 @@ Examples
 
 
 ![image](https://github.com/knowlesy/terraform/assets/20459678/62d1058b-8411-4566-bcd1-f478b004ed27)
+
+Refereing to individual instances you can do the following ([source](https://developer.hashicorp.com/terraform/language/meta-arguments/count#referring-to-instances))
+
+![image](https://github.com/knowlesy/terraform/assets/20459678/608f3f32-0b1e-4780-9bfb-faf590607811)
+
+
+Note the count starts at 0 
+
+Example - will create 5 of the below and incriment the name 
+
+    resource "some_resource" "a" {
+      name    = "name.${count.index}
+      count = 5
+    }
+
+
+Example - will create 3 of the below and incriment the name along the variable
+
+
+    variable "test"{
+    type = list 
+    default = ["ben", "jen", "ten"]
+    }
+
+    resource "some_resource" "a" {
+      name    = var.test[count.index]
+      count = 3
+    }
