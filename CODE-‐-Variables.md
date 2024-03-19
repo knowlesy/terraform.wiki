@@ -49,4 +49,13 @@ If you specify a variable without a value you will be prompted however if your p
 
 1. variables.tf
 1. terraform.tfvars 
-1. command line 
+1. [command line](https://github.com/knowlesy/terraform/wiki/Commands#variables)
+1. Environment Variables 
+
+### Encironment Variables 
+
+Environment variables can be utilised from wheverve terraform cli is ran, these can be on windows / mac / linux for when a user rexecutes terraform or say a azure devops pipeline. 
+
+Existing terraform environment variables [here](https://developer.hashicorp.com/terraform/cli/config/environment-variables)
+
+to use environment variables you can vist the following sites for more information [here](https://medium.com/codex/how-to-use-environment-variables-on-terraform-f2ab6f95f82d) and [here](https://builtin.com/software-engineering-perspectives/terraform-environment-variables)
