@@ -72,3 +72,12 @@ Terraform searches the environment of its own process for environment variables 
 This can be useful when running Terraform in automation, or when running a sequence of Terraform commands in succession with the same variables.
 
 On Windows Power Toys for environment variables is a good soloution to manage different sets of environments within terraform. [link](https://learn.microsoft.com/en-us/windows/powertoys/environment-variables)
+
+
+### Variable Types 
+
+The type argument in a variable block allows you to restrict the [type of value](https://developer.hashicorp.com/terraform/language/expressions/types) that will be accepted as the value for a variable. If no type constraint is set then a value of any type is accepted.
+
+While type constraints are optional, we recommend specifying them; they can serve as helpful reminders for users of the module, and they allow Terraform to return a helpful error message if the wrong type is used.
+
+More [here](https://developer.hashicorp.com/terraform/language/values/variables#type-constraints)
