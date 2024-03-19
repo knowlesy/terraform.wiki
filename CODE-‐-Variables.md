@@ -59,3 +59,11 @@ Environment variables can be utilised from wheverve terraform cli is ran, these 
 Existing terraform environment variables [here](https://developer.hashicorp.com/terraform/cli/config/environment-variables)
 
 to use environment variables you can vist the following sites for more information [here](https://medium.com/codex/how-to-use-environment-variables-on-terraform-f2ab6f95f82d) and [here](https://builtin.com/software-engineering-perspectives/terraform-environment-variables)
+
+TF Documentation on Environment variables is [here](https://developer.hashicorp.com/terraform/language/values/variables#environment-variables)
+
+Terraform searches the environment of its own process for environment variables named TF_VAR_ followed by the name of a declared variable.
+
+This can be useful when running Terraform in automation, or when running a sequence of Terraform commands in succession with the same variables.
+
+On Windows Power Toys for environment variables is a good soloution to manage different sets of environments within terraform. [link](https://learn.microsoft.com/en-us/windows/powertoys/environment-variables)
