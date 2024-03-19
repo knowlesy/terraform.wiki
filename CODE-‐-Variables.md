@@ -81,3 +81,12 @@ The type argument in a variable block allows you to restrict the [type of value]
 While type constraints are optional, we recommend specifying them; they can serve as helpful reminders for users of the module, and they allow Terraform to return a helpful error message if the wrong type is used.
 
 More [here](https://developer.hashicorp.com/terraform/language/values/variables#type-constraints)
+
+![image](https://github.com/knowlesy/terraform/assets/20459678/184d061d-7445-42f5-b333-9ef7e5dd98d0)
+
+### [Mapped and List Type Variables](https://developer.hashicorp.com/terraform/language/values/variables#complex-typed-values) 
+
+
+When variable values are provided in a variable definitions file, you can use Terraform's usual syntax for [literal expressions](https://developer.hashicorp.com/terraform/language/expressions/types#literal-expressions) to assign complex-typed values, like lists and maps.
+
+Examples of this can be found [here for maps](https://spacelift.io/blog/terraform-map-variable) and [here for lists](https://terraformguru.com/terraform-certification-using-azure-cloud/25-Input-Variables-Collection-Type-Lists/)
