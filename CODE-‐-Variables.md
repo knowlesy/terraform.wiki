@@ -52,6 +52,11 @@ If you specify a variable without a value you will be prompted however if your p
 1. [command line](https://github.com/knowlesy/terraform/wiki/Commands#variables)
 1. Environment Variables 
 
+Order of precedence 
+
+![image](https://github.com/knowlesy/terraform/assets/20459678/86f043f5-9c46-4425-b247-d300c589c715)
+[source](https://developer.hashicorp.com/terraform/language/values/variables#variable-definition-precedence)
+
 ### Encironment Variables 
 
 Environment variables can be utilised from wheverve terraform cli is ran, these can be on windows / mac / linux for when a user rexecutes terraform or say a azure devops pipeline. 
