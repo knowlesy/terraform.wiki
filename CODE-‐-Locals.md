@@ -10,3 +10,5 @@ See the example below
 ![image](https://github.com/knowlesy/terraform/assets/20459678/674ffa14-4880-4dd4-a866-199c220d322c)
 
 Code example [here](https://github.com/knowlesy/terraform/tree/main/Misc/locals)
+
+Note try and use these sparingly as it can complicate troubleshooting 
