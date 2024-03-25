@@ -1,4 +1,4 @@
-A local value assigns a name to an [expression](https://developer.hashicorp.com/terraform/language/expressions), so you can use the name multiple times within a module instead of repeating the expression. ([source](https://developer.hashicorp.com/terraform/language/values/locals)
+A local value assigns a name to an [expression](https://developer.hashicorp.com/terraform/language/expressions), so you can use the name multiple times within a module instead of repeating the expression. ([source](https://developer.hashicorp.com/terraform/language/values/locals))
 
 locals are not limited to literal constants; they can also reference other values in the module in order to transform or combine them, including variables, resource attributes, or other local value.
 
