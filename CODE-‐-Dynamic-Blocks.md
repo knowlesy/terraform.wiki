@@ -15,7 +15,7 @@ resrouce "firewall rule" "fw3"{
 }"
 ```
 
-Could become 
+Could become the below - "which is supported inside resource, data, provider, and provisioner"
 
 ```
 variabe "rules" {
