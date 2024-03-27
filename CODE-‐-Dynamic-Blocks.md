@@ -1,0 +1,36 @@
+"Within top-level block constructs like resources, expressions can usually be used only when assigning a value to an argument using the name = expression form. This covers many uses, but some resource types include repeatable nested blocks in their arguments" [source](https://developer.hashicorp.com/terraform/language/expressions/dynamic-blocks)
+
+
+```
+resrouce "firewall rule" "fw1"{
+...stuff
+}"
+
+resrouce "firewall rule" "fw2"{
+...stuff
+}"
+
+resrouce "firewall rule" "fw3"{
+...stuff
+}"
+```
+
+Could become 
+
+```
+variabe "rules" {
+default = [80, 443, 25]
+}
+
+resrouce "firewall rule" "fw"{
+
+dynamic "ports" {
+for_each = var.rules
+content {
+inbound = ingress.value
+outbound = ingress.value
+protocol = tcp
+    }
+  }
+}
+```
