@@ -68,6 +68,8 @@ This won't modify your real remote objects, but it will modify the TF STATE!
 ### [taint / replace ](https://developer.hashicorp.com/terraform/cli/commands/taint)
 "The terraform taint command informs Terraform that a particular object has become degraded or damaged. Terraform represents this by marking the object as "tainted" in the Terraform state, and Terraform will propose to replace it in the next plan you create."
 
+Taint is now deprecated so use the "[-replace option](https://developer.hashicorp.com/terraform/cli/commands/plan#replace-address) with terraform apply to force Terraform to replace an object even though there are no configuration changes that would require it."
+
 ```
-aws_security_group.dynamicDemo
+terraform apply -replace="aws_security_group.dynamicDemo"
 ```
