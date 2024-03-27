@@ -1,4 +1,4 @@
-"The special terraform configuration block type is used to configure some behaviors of Terraform itself, such as requiring a minimum Terraform version to apply your configuration.".[source](https://developer.hashicorp.com/terraform/language/settings)
+"The special terraform configuration block type is used to configure some behaviors of Terraform itself, such as requiring a minimum Terraform version to apply your configuration.".[source](https://developer.hashicorp.com/terraform/language/settings) this is also the same for providers. 
 
 Example
 
