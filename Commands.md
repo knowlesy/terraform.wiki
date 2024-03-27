@@ -106,3 +106,19 @@ terraform graph -type=plan | dot -Tpng >graph.png
 ```
 
 [example](https://github.com/knowlesy/terraform/blob/main/Misc/Dates/example-outputs.png), [example2](https://github.com/knowlesy/terraform/blob/main/Misc/Dates/example-outputs2.png) , Note the state can also be used to lookup outputs 
+
+### [refresh](https://developer.hashicorp.com/terraform/cli/commands/plan#:~:text=%2Drefresh%3Dfalse%20%2D%20Disables,the%20planning%20operation.)
+
+"Disables the default behavior of synchronizing the Terraform state with remote objects before checking for configuration changes. This can make the planning operation faster by reducing the number of remote API requests. However, setting refresh=false causes Terraform to ignore external changes, which could result in an incomplete or incorrect plan."
+
+```
+ terraform plan -refresh=false
+```
+### [target](https://developer.hashicorp.com/terraform/cli/commands/plan#target-address)
+
+" Instructs Terraform to focus its planning efforts only on resource instances which match the given address and on any objects that those instances depend on."
+
+```
+terraform plan -target=ADDRESS
+
+```
