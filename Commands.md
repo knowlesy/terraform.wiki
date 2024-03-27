@@ -64,3 +64,10 @@ This command reads the current settings from all managed remote objects and upda
 This won't modify your real remote objects, but it will modify the TF STATE! 
 
     terraform apply -refresh-only -auto-approve
+
+### [taint / replace ](https://developer.hashicorp.com/terraform/cli/commands/taint)
+"The terraform taint command informs Terraform that a particular object has become degraded or damaged. Terraform represents this by marking the object as "tainted" in the Terraform state, and Terraform will propose to replace it in the next plan you create."
+
+```
+aws_security_group.dynamicDemo
+```
