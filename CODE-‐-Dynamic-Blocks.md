@@ -30,6 +30,7 @@ content {
 inbound = ingress.value
 outbound = ingress.value
 protocol = tcp
+address = ["1.1.1.1"]
     }
   }
 }
