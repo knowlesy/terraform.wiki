@@ -95,3 +95,14 @@ terraform graph -type=plan | dot -Tpng >graph.png
 
 ```
 [graphviz](https://graphviz.org/download/) required fpr image conversion. [Example](https://github.com/knowlesy/terraform/blob/main/Misc/locals/graph.png)
+
+### [output](https://developer.hashicorp.com/terraform/cli/commands/output)
+
+"The terraform output command is used to extract the value of an output variable from the state file."
+
+```
+ terraform output 
+ terraform output lb_address
+```
+
+[example](https://github.com/knowlesy/terraform/blob/main/Misc/Dates/example-outputs.png), [example2](https://github.com/knowlesy/terraform/blob/main/Misc/Dates/example-outputs2.png) , Note the state can also be used to lookup outputs 
