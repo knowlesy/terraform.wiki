@@ -34,3 +34,8 @@ protocol = tcp
   }
 }
 ```
+
+Code Example
+![image](https://github.com/knowlesy/terraform/assets/20459678/ef2d8981-a1df-4195-a61d-ee6bb320d4ba)
+
+[Source](https://github.com/knowlesy/terraform/blob/main/Misc/dynamic%20blocks/main.tf)
