@@ -25,15 +25,27 @@ This command creates an execution plan, which lets you preview the changes that 
 * Compares the current configuration to the prior state and noting any differences.
 * Proposes a set of change actions that should, if applied, make the remote objects match the configuration.
 
+```
+terraform plan
+```
 
-    `terraform plan`
+Plan output file - which enables to take a copy in which you can apply at a later date of your plan to ensure only the changes shown in the plan are applied
 
+```
+terraform plan -out main.tfplan
+```
 
 ### [deploy the config](https://www.terraform.io/cli/commands/apply)
 This command executes the actions proposed in a Terraform plan.
 
     terraform apply
     terraform apply -auto-approve
+
+Terraform apply plan - this is to apply a specific plan 
+
+```
+terraform apply main.tfplan
+```
 
 ### [destroy](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/aws-destroy)
 
@@ -82,4 +94,4 @@ terraform apply -replace="aws_security_group.dynamicDemo"
 terraform graph -type=plan | dot -Tpng >graph.png
 
 ```
-[graphviz](https://graphviz.org/download/) required fpr image conversion 
+[graphviz](https://graphviz.org/download/) required fpr image conversion. [Example](https://github.com/knowlesy/terraform/blob/main/Misc/locals/graph.png)
