@@ -73,3 +73,13 @@ Taint is now deprecated so use the "[-replace option](https://developer.hashicor
 ```
 terraform apply -replace="aws_security_group.dynamicDemo"
 ```
+
+### [graph](https://developer.hashicorp.com/terraform/cli/commands/graph)
+
+"The terraform graph command produces descriptions of the relationships between objects in a Terraform configuration"
+
+```
+terraform graph -type=plan | dot -Tpng >graph.png
+
+```
+[graphviz](https://graphviz.org/download/) required fpr image conversion 
