@@ -6,6 +6,7 @@ In some rare cases, it is convenient to be able to override specific portions of
 
 Good practise is to break down .tf files into what their responsible for example 
 
-* variables
-* vm
-* permissions
+* variables.tf
+* vm.tf
+* permissions.tf
+* provisioner.tf
