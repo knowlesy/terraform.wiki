@@ -22,7 +22,7 @@ resource "azurerm_data_disk" "example" {
 ```
 
 
-## Meta-Argument
+## Meta-Argument - Lifecycle
 
 The [Resource Behavior](https://developer.hashicorp.com/terraform/language/resources/behavior) page describes the general lifecycle for resources. Some details of that behavior can be customized using the special nested `lifecycle `block within a resource block body.
 
