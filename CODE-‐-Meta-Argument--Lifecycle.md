@@ -29,7 +29,7 @@ The [Resource Behavior](https://developer.hashicorp.com/terraform/language/resou
 [Source](https://developer.hashicorp.com/terraform/language/meta-arguments/lifecycle)
 
 
-List of different meta arguments
+List of other meta arguments
 
 * [depends_on](https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on) ensure an object isnt created in advance of another in which it may depend.
 * [count](https://developer.hashicorp.com/terraform/language/meta-arguments/count) Terraform will create that many instances
