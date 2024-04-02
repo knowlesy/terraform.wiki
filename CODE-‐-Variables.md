@@ -90,3 +90,16 @@ More [here](https://developer.hashicorp.com/terraform/language/values/variables#
 When variable values are provided in a variable definitions file, you can use Terraform's usual syntax for [literal expressions](https://developer.hashicorp.com/terraform/language/expressions/types#literal-expressions) to assign complex-typed values, like lists and maps.
 
 Examples of this can be found [here for maps](https://spacelift.io/blog/terraform-map-variable) and [here for lists](https://terraformguru.com/terraform-certification-using-azure-cloud/25-Input-Variables-Collection-Type-Lists/)
+
+### SET 
+
+as well as the set type there is the set function `toset`
+
+```
+ toset(["a", "b", "c"])
+```
+
+<img width="248" alt="image" src="https://github.com/knowlesy/terraform/assets/20459678/5ddc0688-e485-4320-b175-6a8084c7cddd">
+
+
+"Explicit type conversions are rarely necessary in Terraform because it will convert types automatically where required. Use the explicit type conversion functions only to normalize types returned in module outputs." [Source](https://developer.hashicorp.com/terraform/language/functions/toset)
