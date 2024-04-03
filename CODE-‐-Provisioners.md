@@ -48,3 +48,12 @@ Example
     command = "echo 'Destroy-time provisioner'"
   }
 ```
+
+### handling failure
+By default, provisioners that fail will also cause the Terraform apply itself to fail. The on_failure setting can be used to change this. The allowed values are:
+
+* [continue](https://developer.hashicorp.com/terraform/language/resources/provisioners/syntax#continue) - Ignore the error and continue with creation or destruction.
+
+* [fail](https://developer.hashicorp.com/terraform/language/resources/provisioners/syntax#fail) - Raise an error and stop applying (the default behavior). If this is a creation provisioner, taint the resource.
+
+[source](https://developer.hashicorp.com/terraform/language/resources/provisioners/syntax#failure-behavior)
