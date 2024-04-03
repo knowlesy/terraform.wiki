@@ -1,0 +1,4 @@
+"Don't repeat yourself" (DRY) is a [principle](https://en.wikipedia.org/wiki/Principle#Principle_as_axiom_or_logical_fundament) of [software development](https://en.wikipedia.org/wiki/Software_development_process) aimed at reducing repetition of [information](https://en.wikipedia.org/wiki/Information_theory) which is likely to change, replacing it with [abstractions](https://en.wikipedia.org/wiki/Information_hiding) that are less likely to change, or using [data normalization](https://en.wikipedia.org/wiki/Data_normalization) which avoids redundancy in the first place.
+
+
+[Source](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
