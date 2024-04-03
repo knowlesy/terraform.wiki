@@ -9,3 +9,5 @@ Enabling
 [Windows](https://support.hashicorp.com/hc/en-us/articles/360001113727-Enabling-trace-level-logs-in-Terraform-CLI-Cloud-or-Enterprise#:~:text=running%3A%20unset%20TF_LOG-,Windows,-In%20your%20PowerShell)
 
 `TF_LOG_PATH ` is a variable to specify a specific detination for the log
+
+Dont forget to inspect the state as this should be the source of truth however tht isnt always the case 
