@@ -6,7 +6,7 @@ Modules are the main way to package and reuse resource configurations with Terra
 
 **[Available Modules](https://registry.terraform.io/browse/modules)** - These will be a micture of community and enterprise modules available for you to intergrate witnin your terraform code 
 
-[Example Module](https://github.com/knowlesy/terraform/blob/main/Misc/mod_demo/moduledemo.tf) - Basic module example 
+[Example Module](https://github.com/knowlesy/terraform/blob/main/Misc/mod_demo/moduledemo.tf) - Basic module example another [example](https://github.com/knowlesy/terraform/tree/main/Misc/mod_demo_2).
 
 
 [Using Modules](https://developer.hashicorp.com/terraform/language/modules#using-modules)
