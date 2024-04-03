@@ -34,3 +34,17 @@ Note that even though the resource will be fully created when the provisioner is
 
 The `file `provisioner copies files or directories from the machine running Terraform to the newly created resource. The file provisioner supports both _ssh and winrm_ type [connections](https://developer.hashicorp.com/terraform/language/resources/provisioners/connection).
 
+### Creation / Destroy Time Provisioners
+
+"By default, provisioners run when the resource they are defined within is created. Creation-time provisioners are only run during creation, not during updating or any other lifecycle. They are meant as a means to perform bootstrapping of a system."  [source](https://developer.hashicorp.com/terraform/language/resources/provisioners/syntax#creation-time-provisioners)
+
+"If `when = destroy` is specified, the provisioner will run when the resource it is defined within is destroyed." [source](https://developer.hashicorp.com/terraform/language/resources/provisioners/syntax#destroy-time-provisioners)
+
+Example 
+
+```
+ provisioner "local-exec" {
+    when    = destroy
+    command = "echo 'Destroy-time provisioner'"
+  }
+```
