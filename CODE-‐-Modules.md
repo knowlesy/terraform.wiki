@@ -16,3 +16,40 @@ Modules are the main way to package and reuse resource configurations with Terra
 * [Module Sources](https://developer.hashicorp.com/terraform/language/modules/sources) documents what kinds of paths, addresses, and URIs can be used in the source argument of a module block.
 
 The Meta-Arguments section documents special arguments that can be used with every module, including [`providers`](https://developer.hashicorp.com/terraform/language/meta-arguments/module-providers), [`depends_on`](https://developer.hashicorp.com/terraform/language/meta-arguments/depends_on), [`count`](https://developer.hashicorp.com/terraform/language/meta-arguments/count), and [`for_each`](https://developer.hashicorp.com/terraform/language/meta-arguments/for_each).
+
+
+[Using registry modules](https://developer.hashicorp.com/terraform/tutorials/modules/module-use) here is an [example](https://github.com/knowlesy/terraform/tree/main/Misc/mod_demo_4) of calling a registry module 
+
+Publishing your own module you can read about the requirements [here](https://developer.hashicorp.com/terraform/registry/modules/publish#publishing-a-public-module). 
+
+Part of the module requirements is understanding the [module structure](https://developer.hashicorp.com/terraform/language/modules/develop/structure )
+
+```
+.
+├── README.md
+├── main.tf
+├── variables.tf
+├── outputs.tf
+├── ...
+├── modules/
+│   ├── nestedA/
+│   │   ├── README.md
+│   │   ├── variables.tf
+│   │   ├── main.tf
+│   │   ├── outputs.tf
+│   ├── nestedB/
+│   ├── .../
+├── examples/
+│   ├── exampleA/
+│   │   ├── main.tf
+│   ├── exampleB/
+│   ├── .../
+```
+
+Some other requirements
+
+* Must be on github
+* Must be 3 part name terraform-<PROVIDER>-<NAME>
+* repo description will populate module description
+* follow the standard structure as per above
+* use semantic versioning
