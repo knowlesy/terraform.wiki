@@ -12,6 +12,8 @@ Despite the state being stored remotely, all Terraform commands such as terrafor
 
 Testing state lock tf [here](https://github.com/knowlesy/terraform/blob/main/Misc/Sleep/main.tf)
 
+NOTE: You may need to relese the state lock either utilising the `[force-unlock](https://developer.hashicorp.com/terraform/cli/commands/force-unlock)` command or manually by going to where the state is stored. 
+
 Example remote backends = of course there is local (list of backends and their documentation [here](https://developer.hashicorp.com/terraform/language/settings/backends/azurerm))
 
 * S3
