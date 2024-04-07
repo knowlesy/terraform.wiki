@@ -122,3 +122,15 @@ terraform graph -type=plan | dot -Tpng >graph.png
 terraform plan -target=ADDRESS
 
 ```
+
+### [state](https://developer.hashicorp.com/terraform/cli/commands/state)
+
+The `terraform state` command is used for advanced state management. As your Terraform usage becomes more advanced, there are some cases where you may need to modify the [Terraform state](https://developer.hashicorp.com/terraform/language/state). Rather than modify the state directly, the terraform state commands can be used in many cases instead.
+
+This command is a nested subcommand, meaning that it has further subcommands. These subcommands are listed to the left.
+
+```
+terraform state <subcommand> [options] [args]
+```
+
+More [here](https://github.com/knowlesy/terraform/wiki/Terraform-State---Backend)
