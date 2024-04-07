@@ -65,3 +65,16 @@ sub commands
 * [rm](https://developer.hashicorp.com/terraform/cli/commands/state/rm) -  used to remove a binding to an existing remote object without first destroying it, which will effectively make Terraform "forget" the object while it continues to exist in the remote system.
 * [backup](https://developer.hashicorp.com/terraform/cli/commands/state#backups) - All terraform state subcommands that modify the state write backup files. The path of these backup file can be controlled with -backup.
 
+### datasource
+
+"The terraform_remote_state data source uses the latest state snapshot from a specified state backend to retrieve the root module output values from some other Terraform configuration." [source](https://developer.hashicorp.com/terraform/language/state/remote-state-data)
+
+Example use for referencing a seperate state to influce creation of another resource 
+
+```
+# Terraform >= 0.12
+resource "aws_instance" "foo" {
+  # ...
+  subnet_id = data.terraform_remote_state.vpc.outputs.subnet_id
+}
+```
