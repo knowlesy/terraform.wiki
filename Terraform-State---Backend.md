@@ -4,7 +4,7 @@ Terraform uses persisted state data to keep track of the resources it manages. M
 
 This page describes how to configure a backend by adding the [`backend ` block](https://developer.hashicorp.com/terraform/language/settings/backends/configuration#using-a-backend-block) to your configuration." [Source](https://developer.hashicorp.com/terraform/language/settings/backends/configuration)
 
-Example backends 
+Example remote backends = of course there is local 
 
 * S3
 * Consul
@@ -25,3 +25,5 @@ terraform {
 }
 
 ```
+
+REMIDER : always think about credentials when using this - who has access / levels of access etc .... 
