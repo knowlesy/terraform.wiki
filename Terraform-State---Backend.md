@@ -8,6 +8,9 @@ This page describes how to configure a backend by adding the [`backend ` block](
 
 Despite the state being stored remotely, all Terraform commands such as terraform console, the terraform state operations, terraform taint, and more will continue to work as if the state was local." [source](https://developer.hashicorp.com/terraform/language/state/backends)
 
+<img width="610" alt="image" src="https://github.com/knowlesy/terraform/assets/20459678/992277e1-0fba-4da8-8012-2d7fdf525ead">
+
+Testing state lock tf [here](https://github.com/knowlesy/terraform/blob/main/Misc/Sleep/main.tf)
 
 Example remote backends = of course there is local (list of backends and their documentation [here](https://developer.hashicorp.com/terraform/language/settings/backends/azurerm))
 
