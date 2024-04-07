@@ -4,6 +4,10 @@ Terraform uses persisted state data to keep track of the resources it manages. M
 
 This page describes how to configure a backend by adding the [`backend ` block](https://developer.hashicorp.com/terraform/language/settings/backends/configuration#using-a-backend-block) to your configuration." [Source](https://developer.hashicorp.com/terraform/language/settings/backends/configuration)
 
+"Backends are responsible for storing state and providing an API for [state locking](https://developer.hashicorp.com/terraform/language/state/locking). State locking is optional.
+
+Despite the state being stored remotely, all Terraform commands such as terraform console, the terraform state operations, terraform taint, and more will continue to work as if the state was local." [source](https://developer.hashicorp.com/terraform/language/state/backends)
+
 
 Example remote backends = of course there is local (list of backends and their documentation [here](https://developer.hashicorp.com/terraform/language/settings/backends/azurerm))
 
