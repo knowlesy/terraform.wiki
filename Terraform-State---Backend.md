@@ -5,7 +5,7 @@ Terraform uses persisted state data to keep track of the resources it manages. M
 This page describes how to configure a backend by adding the [`backend ` block](https://developer.hashicorp.com/terraform/language/settings/backends/configuration#using-a-backend-block) to your configuration." [Source](https://developer.hashicorp.com/terraform/language/settings/backends/configuration)
 
 
-Example remote backends = of course there is local 
+Example remote backends = of course there is local (list of backends and their documentation [here](https://developer.hashicorp.com/terraform/language/settings/backends/azurerm))
 
 * S3
 * Consul
