@@ -134,3 +134,24 @@ terraform state <subcommand> [options] [args]
 ```
 
 More [here](https://github.com/knowlesy/terraform/wiki/Terraform-State---Backend)
+
+### [import](https://developer.hashicorp.com/terraform/cli/import)
+
+The `terraform import` CLI command can only import resources into the [state](https://developer.hashicorp.com/terraform/language/state). Importing via the CLI does not generate configuration. If you want to generate the accompanying configuration for imported resources, [use the import block instead](https://developer.hashicorp.com/terraform/language/import).
+
+Before you run terraform import you must manually write a resource configuration block for the resource. The resource block describes where Terraform should map the imported object.
+
+See more on execution [here](https://developer.hashicorp.com/terraform/cli/import/usage)
+
+```
+#TF file 
+resource "aws_instance" "example" {
+  # ...instance configuration...
+}
+
+#CLI execution 
+terraform import aws_instance.example i-abcd1234
+
+```
+
+NOTE: This command locates the AWS EC2 instance with ID i-abcd1234
