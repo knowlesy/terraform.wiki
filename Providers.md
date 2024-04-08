@@ -66,3 +66,34 @@ The following operators are valid:
 
 [~> 1.0.4](https://developer.hashicorp.com/terraform/language/expressions/version-constraints#1-0-4): Allows Terraform to install 1.0.5 and 1.0.10 but not 1.1.0.
 [~> 1.1](https://developer.hashicorp.com/terraform/language/expressions/version-constraints#1-1): Allows Terraform to install 1.2 and 1.10 but not 2.0.
+
+
+### multiple providers 
+
+"You can optionally define multiple configurations for the same provider, and select which one to use on a per-resource or per-module basis. The primary reason for this is to support multiple regions for a cloud platform; other examples include targeting multiple Docker hosts, multiple Consul hosts, etc." [source](https://developer.hashicorp.com/terraform/language/providers/configuration#alias-multiple-provider-configurations)
+
+Example 
+
+```
+provider "aws" {
+  region                      = "us-east-1"
+  alias                       = "test1"
+}
+provider "aws" {
+  region                      = "us-east-2"
+  alias                       = "test2"
+}
+resource "aws_instance" "myec2-1" {
+  ami           = "ami-00c39f71452c08778"
+  instance_type = "t2.micro"
+  provider      = aws.test1
+}
+resource "aws_instance" "myec2-2" {
+  ami           = "ami-00c39f71452c08778"
+  instance_type = "t2.micro"
+  provider      = aws.test2
+}
+
+```
+
+[full example](https://github.com/knowlesy/terraform/blob/main/Misc/multiple_providers/main.tf)
