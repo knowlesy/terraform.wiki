@@ -97,3 +97,5 @@ resource "aws_instance" "myec2-2" {
 ```
 
 [full example](https://github.com/knowlesy/terraform/blob/main/Misc/multiple_providers/main.tf)
+
+An alternative way to store secrets for multiple providers is [here](https://github.com/knowlesy/terraform/tree/main/Misc/credentials)
