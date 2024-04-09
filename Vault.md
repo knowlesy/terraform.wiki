@@ -12,3 +12,21 @@ API keys for external services, credentials for service-oriented architecture co
 Vault validates and authorizes clients (users, machines, apps) before providing them access to secrets or stored sensitive data.
 
 [Source](https://developer.hashicorp.com/vault/docs/what-is-vault)
+
+
+Example usage 
+
+```
+provider "vault" {
+  address = "http://127.0.0.1:8200"
+  auth_login {
+    path = "auth/aws/login"
+    method = "aws"
+    parameters = {
+      role = "dev-role-iam"
+    }
+  }
+}
+```
+
+More [here](https://registry.terraform.io/providers/hashicorp/vault/latest/docs)
