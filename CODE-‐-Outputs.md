@@ -13,3 +13,5 @@ output "not_secure_sas_url_query_string" {
 
 
 [Example](https://github.com/knowlesy/terraform/blob/main/Misc/Outputs/sensitive_info/main.tf) - of using outputs and dealing with sensitive outputs 
+
+REMINDER: the output when marked as sensitibve will not be removed or obfuscated in the state 
