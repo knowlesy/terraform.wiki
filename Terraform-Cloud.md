@@ -1,0 +1,3 @@
+"Terraform Cloud is a platform that performs Terraform runs to provision infrastructure, either on demand or in response to various events. Unlike a general-purpose continuous integration (CI) system, it is deeply integrated with Terraform's workflows and data, which allows it to make Terraform significantly more convenient and powerful."
+
+[source](https://developer.hashicorp.com/terraform/cloud-docs/overview)
