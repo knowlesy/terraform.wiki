@@ -11,3 +11,5 @@ Enabling
 `TF_LOG_PATH ` is a variable to specify a specific detination for the log
 
 Dont forget to inspect the state as this should be the source of truth however tht isnt always the case 
+
+Using the console can also help, see https://prefetch.net/blog/2020/04/27/using-the-terraform-console-to-debug-interpolation-syntax/ 
