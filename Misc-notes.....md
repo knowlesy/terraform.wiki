@@ -14,3 +14,13 @@ The `terraform providers schema` command is used to print detailed schemas for t
 ### tf cloud
 
 The `terraform logout` command is used to remove credentials stored by terraform login
+
+### Supported Operating Systems
+Terraform Enterprise currently supports running under the following operating systems:
+
+* Debian 10 / 11
+* Ubuntu 18.04 / 20.04
+* Red Hat Enterprise Linux 7.4 - 7.9 / 8.4 - 8.7 ([RedHat Linux Requirements](https://developer.hashicorp.com/terraform/enterprise/replicated/requirements/os-specific/rhel-requirements))
+* CentOS 7.4 - 7.9 / 8.4 ([CentOS Requirements](https://developer.hashicorp.com/terraform/enterprise/replicated/requirements/os-specific/centos-requirements))
+* Amazon Linux 2.0
+* Oracle Linux 7.4 - 7.9 / 8.4
