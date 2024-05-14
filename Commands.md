@@ -46,6 +46,7 @@ Terraform apply plan - this is to apply a specific plan
 ```
 terraform apply main.tfplan
 ```
+apply command runs 10 opperations in parralell by[default](https://developer.hashicorp.com/terraform/cli/commands/apply#parallelism-n)
 
 ### [destroy](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/aws-destroy)
 
