@@ -10,3 +10,7 @@ The configuration can be placed in a single file whose location depends on the h
 ### providers schema
 
 The `terraform providers schema` command is used to print detailed schemas for the providers used in the current configuration.
+
+### tf cloud
+
+The `terraform logout` command is used to remove credentials stored by terraform login
