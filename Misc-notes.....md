@@ -24,3 +24,8 @@ Terraform Enterprise currently supports running under the following operating sy
 * CentOS 7.4 - 7.9 / 8.4 ([CentOS Requirements](https://developer.hashicorp.com/terraform/enterprise/replicated/requirements/os-specific/centos-requirements))
 * Amazon Linux 2.0
 * Oracle Linux 7.4 - 7.9 / 8.4
+
+### formatting
+
+Indent two spaces for each nesting level
+
