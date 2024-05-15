@@ -29,3 +29,15 @@ Terraform Enterprise currently supports running under the following operating sy
 
 Indent two spaces for each nesting level
 
+### backend
+
+With a partial configuration, the remaining configuration arguments must be provided as part of [the initialization process](https://developer.hashicorp.com/terraform/cli/init).
+
+There are several ways to supply the remaining arguments:
+
+* File: A configuration file may be specified via the init command line. To specify a file, use the -backend-config=PATH option when running terraform init. If the file contains secrets it may be kept in a secure data store, such as [Vault](https://www.vaultproject.io/), in which case it must be downloaded to the local disk before running Terraform.
+
+* Command-line key/value pairs: Key/value pairs can be specified via the init command line. Note that many shells retain command-line flags in a history file, so this isn't recommended for secrets. To specify a single key/value pair, use the -backend-config="KEY=VALUE" option when running terraform init.
+
+* Interactively: Terraform will interactively ask you for the required values, unless interactive input is disabled. Terraform will not prompt for optional values.
+
