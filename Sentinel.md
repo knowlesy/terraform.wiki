@@ -23,3 +23,5 @@ Sentinel has three enforcement levels:
 * Soft Mandatory: The policy must pass unless an override is specified. The semantics of "override" are specific to each Sentinel-enabled application. The purpose of this level is to provide a level of privilege separation for a behavior. Additionally, the override provides non-repudiation since at least the primary actor was explicitly overriding a failed policy.
 
 * Hard Mandatory: The policy must pass no matter what. The only way to override a hard mandatory policy is to explicitly remove the policy. It should be used in situations where an override is not possible.
+
+[source](https://developer.hashicorp.com/sentinel/docs/concepts/enforcement-levels)
